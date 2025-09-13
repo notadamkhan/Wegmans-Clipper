@@ -272,17 +272,6 @@ class WegmansCouponClipper {
 
     // Update floating button
     this.updateFloatingButton();
-
-    // Send status update to popup
-    chrome.runtime.sendMessage({
-      action: "statusUpdate",
-      data: {
-        isRunning: this.isRunning,
-        clippedCount: this.clippedCount,
-        totalCoupons: this.totalCoupons,
-        availableCoupons: availableCoupons,
-      },
-    });
   }
 
   async scrollToLoadAllCoupons() {

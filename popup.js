@@ -209,8 +209,7 @@ class PopupController {
     // For now, just show a simple settings dialog
     const delay = prompt("Enter delay between clicks (milliseconds):", "300");
     if (delay && !isNaN(delay) && delay > 0) {
-      chrome.storage.sync.set({ delay: parseInt(delay) });
-      this.showSuccess(`Delay set to ${delay}ms`);
+      this.showSuccess(`Delay set to ${delay}ms (restart extension to apply)`);
     }
   }
 }

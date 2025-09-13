@@ -3,14 +3,7 @@
   "name": "Wegmans Coupon Clipper",
   "version": "1.0.0",
   "description": "Automatically clips all available coupons on Wegmans.com",
-  "permissions": [
-    "activeTab",
-    "storage",
-    "scripting",
-    "alarms",
-    "notifications"
-  ],
-  "host_permissions": ["https://www.wegmans.com/*", "https://wegmans.com/*"],
+  "permissions": ["activeTab", "scripting"],
   "background": {
     "service_worker": "background.js"
   },
